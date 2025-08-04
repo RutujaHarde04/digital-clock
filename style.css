@@ -1,0 +1,24 @@
+ .clock-screen{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 100px;
+            background-color: #b8b894;
+            padding: 20px;
+            color:#4d6600 ;
+
+        }
+        .clock-container{
+           background-color: black;
+           width: 500px;
+           padding: 30px;
+           border-radius: 10px;
+           margin: 100px auto;
+        }
+
+        .am-pm {
+    font-size: 40px;
+    margin-left: 10px;
+    align-self: flex-start;
+    margin-top: 20px;
+}
